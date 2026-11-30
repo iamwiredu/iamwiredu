@@ -11,7 +11,7 @@ Petroleum engineer based in Ghana. I write software for petroleum engineering pr
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Volve Production Forecasting**](https://github.com/iamwiredu/volve-production-forecasting) | Compares machine-learning forecasts with Arps decline-curve analysis on Equinor's open Volve field data, using the same wells and the same held-out period *(in progress)* | Python, pandas, scikit-learn, Jupyter |
+| [**Volve Production Forecasting**](https://github.com/iamwiredu/volve-production-forecasting) | Forecasts daily oil production on Equinor's Volve field with Arps decline curves, XGBoost and an LSTM. A hybrid decline-curve × XGBoost model cut forecast error (WAPE) from 67.6% to 59.1% compared with Arps alone, and a blind-well test checks how well models transfer to unseen wells | Python, pandas, XGBoost, PyTorch, SHAP |
 | [**Hagedorn–Brown Flow Calculator**](https://github.com/iamwiredu/HBG) | Pressure drop in a vertical gas–liquid well using the modified Hagedorn–Brown method, Griffith bubble flow and the Orkiszewski regime check ([live](https://hagedorn-brown-calculator.vercel.app)) | Python, Django |
 | [**Separator Sizing Tool**](https://github.com/iamwiredu/separatorSizing) | Preliminary sizing of vertical and horizontal gas–liquid separators with the Souders–Brown method ([live](https://separator-sizing-tool.vercel.app)) | Python, Django |
 
