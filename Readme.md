@@ -13,7 +13,7 @@ Petroleum engineer based in Ghana. I write software for petroleum engineering pr
 |---|---|---|
 | [**Volve Production Forecasting**](https://github.com/iamwiredu/volve-production-forecasting) | Compares machine-learning forecasts with Arps decline-curve analysis on Equinor's open Volve field data, using the same wells and the same held-out period *(in progress)* | Python, pandas, scikit-learn, Jupyter |
 | [**Hagedorn–Brown Flow Calculator**](https://github.com/iamwiredu/HBG) | Pressure drop in a vertical gas–liquid well using the modified Hagedorn–Brown method, Griffith bubble flow and the Orkiszewski regime check ([live](https://hagedorn-brown-calculator.vercel.app)) | Python, Django |
-| [**Separator Sizing Tool**](https://github.com/iamwiredu/separatorSizing) | Preliminary sizing of vertical and horizontal gas–liquid separators with the Souders–Brown method ([live](https://separator-sizing.vercel.app)) | Python, Django |
+| [**Separator Sizing Tool**](https://github.com/iamwiredu/separatorSizing) | Preliminary sizing of vertical and horizontal gas–liquid separators with the Souders–Brown method ([live](https://separator-sizing-tool.vercel.app)) | Python, Django |
 | [**Ghana Downstream Map**](https://github.com/iamwiredu/ghanaDownstreamMap) | Interactive map of Ghana's refineries, depots, terminals and pipelines ([live](https://iamwiredu.github.io/ghanaDownstreamMap/)) | JavaScript, Leaflet |
 
 ## Skills
